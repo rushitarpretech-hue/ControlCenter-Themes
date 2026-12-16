@@ -1,0 +1,240 @@
+{
+    "version":  "1",
+    "bg":  {
+               "system":  [
+
+                          ],
+               "library":  [
+                               {
+                                   "name":  "glass_fluffycat",
+                                   "portBgUrl":  "/bg/glass_fluffycat.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_fluffydiwali",
+                                   "portBgUrl":  "/bg/glass_fluffydiwali.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_fluffykoi",
+                                   "portBgUrl":  "/bg/glass_fluffykoi.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_fluffypaper",
+                                   "portBgUrl":  "/bg/glass_fluffypaper.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_fluffypixel",
+                                   "portBgUrl":  "/bg/glass_fluffypixel.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_fluffydenim",
+                                   "portBgUrl":  "/bg/glass_fluffydenim.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_fluffymarble",
+                                   "portBgUrl":  "/bg/glass_fluffymarble.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_fluffysakura",
+                                   "portBgUrl":  "/bg/glass_fluffysakura.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_fluffyneon",
+                                   "portBgUrl":  "/bg/glass_fluffyneon.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_fluffymosaic",
+                                   "portBgUrl":  "/bg/glass_fluffymosaic.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_fluffypeacock",
+                                   "portBgUrl":  "/bg/glass_fluffypeacock.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_fluffydino",
+                                   "portBgUrl":  "/bg/glass_fluffydino.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_fluffytulip",
+                                   "portBgUrl":  "/bg/glass_fluffytulip.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_fluffydrops",
+                                   "portBgUrl":  "/bg/glass_fluffydrops.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_fluffyrobin",
+                                   "portBgUrl":  "/bg/glass_fluffyrobin.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_fluffylamp",
+                                   "portBgUrl":  "/bg/glass_fluffylamp.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_fluffydragon",
+                                   "portBgUrl":  "/bg/glass_fluffydragon.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_fluffystreet",
+                                   "portBgUrl":  "/bg/glass_fluffystreet.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_fluffycamp",
+                                   "portBgUrl":  "/bg/glass_fluffycamp.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_fluffyfrog",
+                                   "portBgUrl":  "/bg/glass_fluffyfrog.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_fluffybee",
+                                   "portBgUrl":  "/bg/glass_fluffybee.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_fluffycocoa",
+                                   "portBgUrl":  "/bg/glass_fluffycocoa.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_fluffyastro",
+                                   "portBgUrl":  "/bg/glass_fluffyastro.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_fluffywhale",
+                                   "portBgUrl":  "/bg/glass_fluffywhale.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_fluffyxmas",
+                                   "portBgUrl":  "/bg/glass_fluffyxmas.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_fluffysky",
+                                   "portBgUrl":  "/bg/glass_fluffysky.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_fluffycherry",
+                                   "portBgUrl":  "/bg/glass_fluffycherry.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_fluffybow",
+                                   "portBgUrl":  "/bg/glass_fluffybow.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_fluffypink",
+                                   "portBgUrl":  "/bg/glass_fluffypink.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_fluffylilac",
+                                   "portBgUrl":  "/bg/glass_fluffylilac.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_frost",
+                                   "portBgUrl":  "/bg/glass_frost.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_rose",
+                                   "portBgUrl":  "/bg/glass_rose.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_mint",
+                                   "portBgUrl":  "/bg/glass_mint.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_lilac",
+                                   "portBgUrl":  "/bg/glass_lilac.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_north",
+                                   "portBgUrl":  "/bg/glass_north.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_sunset",
+                                   "portBgUrl":  "/bg/glass_sunset.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_ocean",
+                                   "portBgUrl":  "/bg/glass_ocean.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_peach",
+                                   "portBgUrl":  "/bg/glass_peach.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_prism",
+                                   "portBgUrl":  "/bg/glass_prism.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_emerald",
+                                   "portBgUrl":  "/bg/glass_emerald.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_amber",
+                                   "portBgUrl":  "/bg/glass_amber.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_sapphire",
+                                   "portBgUrl":  "/bg/glass_sapphire.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_obsidian",
+                                   "portBgUrl":  "/bg/glass_obsidian.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_neon",
+                                   "portBgUrl":  "/bg/glass_neon.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_galaxy",
+                                   "portBgUrl":  "/bg/glass_galaxy.webp",
+                                   "landBgUrl":  ""
+                               },
+                               {
+                                   "name":  "glass_lagoon",
+                                   "portBgUrl":  "/bg/glass_lagoon.webp",
+                                   "landBgUrl":  ""
+                               }
+                           ]
+           }
+}
