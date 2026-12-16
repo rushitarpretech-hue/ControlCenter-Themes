@@ -5,7 +5,7 @@
                          "id":  "fluffy",
                          "name":  "Fluffy",
                          "lanKey":  "glass_fluffy",
-                         "iconUrl":  "/theme/cat_fluffy.webp",
+                         "iconUrl":  "/theme/icons/fluffy.png",
                          "items":  [
                                        {
                                            "id":  "glass_fluffycat",
@@ -733,7 +733,7 @@
                          "id":  "glass",
                          "name":  "Glass",
                          "lanKey":  "glass_glass",
-                         "iconUrl":  "/theme/cat_glass.webp",
+                         "iconUrl":  "/theme/icons/glass.png",
                          "items":  [
                                        {
                                            "id":  "glass_frost",
@@ -837,7 +837,7 @@
                          "id":  "aurora",
                          "name":  "Aurora",
                          "lanKey":  "glass_aurora",
-                         "iconUrl":  "/theme/cat_aurora.webp",
+                         "iconUrl":  "/theme/icons/aurora.png",
                          "items":  [
                                        {
                                            "id":  "glass_north",
@@ -941,7 +941,7 @@
                          "id":  "crystal",
                          "name":  "Crystal",
                          "lanKey":  "glass_crystal",
-                         "iconUrl":  "/theme/cat_crystal.webp",
+                         "iconUrl":  "/theme/icons/crystal.png",
                          "items":  [
                                        {
                                            "id":  "glass_prism",
@@ -1045,7 +1045,7 @@
                          "id":  "midnight",
                          "name":  "Midnight",
                          "lanKey":  "glass_midnight",
-                         "iconUrl":  "/theme/cat_midnight.webp",
+                         "iconUrl":  "/theme/icons/midnight.png",
                          "items":  [
                                        {
                                            "id":  "glass_obsidian",

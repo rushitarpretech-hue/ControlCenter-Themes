@@ -343,7 +343,7 @@
                                        }
                                    ],
                          "lanKey":  "explore_tag_hot",
-                         "iconUrl":  "/theme/hot/ic_theme_category_hot.png"
+                         "iconUrl":  "/theme/icons/hot.png"
                      },
                      {
                          "id":  "cute",
@@ -722,7 +722,7 @@
                                        }
                                    ],
                          "lanKey":  "bg_cute",
-                         "iconUrl":  "/theme/cute/ic_theme_category_cute.png"
+                         "iconUrl":  "/theme/icons/cute.png"
                      },
                      {
                          "id":  "dreamy",
@@ -1008,7 +1008,7 @@
                                        }
                                    ],
                          "lanKey":  "dreamy_gpt",
-                         "iconUrl":  "/theme/dreamy/ic_theme_category_dreamy.png"
+                         "iconUrl":  "/theme/icons/dreamy.png"
                      },
                      {
                          "id":  "simple",
@@ -1388,7 +1388,7 @@
                                        }
                                    ],
                          "lanKey":  "bg_simple",
-                         "iconUrl":  "/theme/simple/ic_theme_category_simple.png"
+                         "iconUrl":  "/theme/icons/simple.png"
                      },
                      {
                          "id":  "dark",
@@ -1720,7 +1720,7 @@
                                        }
                                    ],
                          "lanKey":  "mode_dark",
-                         "iconUrl":  "/theme/dark/ic_theme_category_dark.png"
+                         "iconUrl":  "/theme/icons/dark.png"
                      }
                  ]
 }
